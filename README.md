@@ -55,4 +55,6 @@ Hot Dogs are immune to poison.
 Einen Finger kann man brechen, aber fünf Finger, das ist eine Faust.  
 
 There are decades where weeks happen and there are weeks where nothing happens.  
+
+The only thing stopping a bad AI with a GPU is a good AI with a GPU.  
 </details>
